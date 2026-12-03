@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Forecast</title>
+  <meta name="description" content="Current weather and the next two days' forecast for any city.">
+  <link rel="icon" href="logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="logo.png" alt="" width="40" height="24">
+        <span>
+          <strong>Weather</strong>
+          <small>Forecasts for your city</small>
+        </span>
+      </a>
+      <nav aria-label="Main">
+        <a class="nav-pill active" href="index.html" aria-current="page">Home</a>
+        <a class="nav-pill" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <h1>Weather forecast</h1>
+        <p class="lead">Current conditions and the next two days, for any city.</p>
+
+        <form class="search" id="search-form" role="search">
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+          <input type="search" id="search" placeholder="Search for a city" aria-label="City name" autocomplete="off">
+          <button type="button" class="btn-icon" id="locate" title="Use my location" aria-label="Use my location">
+            <i class="fa-solid fa-location-crosshairs" aria-hidden="true"></i>
+          </button>
+          <button type="submit" class="btn-search">Search</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="weather-wrap wrap" aria-live="polite">
+      <p class="status" id="status" hidden></p>
+
+      <div id="weather" hidden>
+        <article class="card card-current">
+          <div class="current-main">
+            <div>
+              <p class="eyebrow" id="local-time"></p>
+              <h2 class="city" id="city"></h2>
+              <p class="condition" id="condition"></p>
+            </div>
+            <div class="current-temp-wrap">
+              <img id="current-icon" src="" alt="" width="96" height="96">
+              <span class="current-temp" id="current-temp"></span>
+            </div>
+          </div>
+
+          <dl class="details">
+            <div>
+              <dt><i class="fa-solid fa-droplet" aria-hidden="true"></i> Humidity</dt>
+              <dd id="humidity"></dd>
+            </div>
+            <div>
+              <dt><i class="fa-solid fa-wind" aria-hidden="true"></i> Wind</dt>
+              <dd id="wind"></dd>
+            </div>
+            <div>
+              <dt><i class="fa-solid fa-umbrella" aria-hidden="true"></i> Chance of rain</dt>
+              <dd id="rain"></dd>
+            </div>
+            <div>
+              <dt><i class="fa-solid fa-temperature-half" aria-hidden="true"></i> Feels like</dt>
+              <dd id="feels"></dd>
+            </div>
+          </dl>
+        </article>
+
+        <div class="forecast" id="forecast"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>Weather data by <a href="https://www.weatherapi.com/" target="_blank" rel="noopener noreferrer">WeatherAPI.com</a></span>
+      <span>&copy; 2026 Weather</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

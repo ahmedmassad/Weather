@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Weather</title>
+  <meta name="description" content="Get in touch about the Weather app.">
+  <link rel="icon" href="logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <img src="logo.png" alt="" width="40" height="24">
+        <span>
+          <strong>Weather</strong>
+          <small>Forecasts for your city</small>
+        </span>
+      </a>
+      <nav aria-label="Main">
+        <a class="nav-pill" href="index.html">Home</a>
+        <a class="nav-pill active" href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page wrap">
+    <h1>Contact</h1>
+    <p class="lead">Questions, feedback or a bug to report? Send a message and I'll get back to you.</p>
+
+    <div class="contact-grid">
+      <aside class="card contact-info">
+        <h2>Details</h2>
+        <ul>
+          <!-- Replace with your real email before publishing -->
+          <li><i class="fa-solid fa-envelope" aria-hidden="true"></i> <a href="mailto:hello@example.com">hello@example.com</a></li>
+          <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Cairo, Egypt</li>
+        </ul>
+      </aside>
+
+      <form class="card contact-form" action="#" method="post">
+        <h2>Send a message</h2>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" required>
+        </div>
+
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn-primary">Send message</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>Weather data by <a href="https://www.weatherapi.com/" target="_blank" rel="noopener noreferrer">WeatherAPI.com</a></span>
+      <span>&copy; 2026 Weather</span>
+    </div>
+  </footer>
+
+</body>
+</html>
